@@ -1,0 +1,111 @@
+LOCUS       CR536510                1263 bp    mRNA    linear   PRI 16-OCT-2008
+DEFINITION  Homo sapiens full open reading frame cDNA clone RZPDo834A0920D for
+            gene GSK3B, glycogen synthase kinase 3 beta; complete cds, incl.
+            stopcodon.
+ACCESSION   CR536510
+VERSION     CR536510.1
+KEYWORDS    Full ORF shuttle clone, Gateway(TM), complete cds.
+SOURCE      Homo sapiens (human)
+  ORGANISM  Homo sapiens
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Mammalia; Eutheria; Euarchontoglires; Primates; Haplorrhini;
+            Catarrhini; Hominidae; Homo.
+REFERENCE   1  (bases 1 to 1263)
+  AUTHORS   Halleck,A., Ebert,L., Mkoundinya,M., Schick,M., Eisenstein,S.,
+            Neubert,P., Kstrang,K., Schatten,R., Shen,B., Henze,S., Mar,W.,
+            Korn,B., Zuo,D., Hu,Y. and LaBaer,J.
+  TITLE     Cloning of human full open reading frames in Gateway(TM) system
+            entry vector (pDONR201)
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1263)
+  AUTHORS   Halleck,A., Ebert,L., Mkoundinya,M., Schick,M., Eisenstein,S.,
+            Neubert,P., Kstrang,K., Schatten,R., Shen,B., Henze,S., Mar,W.,
+            Korn,B., Zuo,D., Hu,Y. and LaBaer,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (23-JUN-2004) RZPD Deutsches Ressourcenzentrum fuer
+            Genomforschung GmbH, Im Neuenheimer Feld 580, D-69120 Heidelberg,
+            Germany
+COMMENT     RZPD; RZPDo834A0920D, ORFNo 3071
+            www.rzpd.de/cgi-bin/products/cl.cgi?CloneID=RZPDo834A0920D RZPDLIB;
+            Human Full ORF Clones Gateway(TM) - RZPD (kan-resist.) RZPD LIB No.
+            834
+            www.rzpd.de/cgi-bin/products/showLib.pl.cgi/response?libNo=834
+            www.rzpd.de/products/orfclones/
+            Contact: Inge Arlart
+            RZPD Deutsches Ressourcenzentrum fuer Genomforschung GmbH,
+            Heubnerweg 6, D-14059 Berlin, Germany
+            Tel: +49 30 32639 100
+            Fax: +49 30 32639 111
+            www.rzpd.de
+            This clone is available from RZPD;
+            contact RZPD (customer.service@rzpd.de) for further information.
+            
+            This CDS clone is a part of a collection of human full ORF clones
+            jointly established and verified by the Harvard Institute of
+            Proteomics and RZPD.
+            This CDS has been cloned incl. stopcodon.
+            The CDS has been inserted into pDONR201 via a BP Clonase(TM)
+            reaction. Additional sequence has been added in front of the start
+            codon: att..AAAAAA GCA GGC TCC ACC (ATG).
+            The stopcodon is followed by the 3' att site:
+            (stop)GACCCAGCTTTCTT..att Compared to the reference sequence
+            BC012760
+            we did not find any amino acid exchanges.
+            Clone distribution: http://www.rzpd.de/products/orfclones/
+FEATURES             Location/Qualifiers
+     source          1..1263
+                     /organism="Homo sapiens"
+                     /mol_type="mRNA"
+                     /db_xref="taxon:9606"
+                     /clone="RZPDo834A0920D"
+                     /clone_lib="Human Full ORF Clones Gateway(TM) - RZPD"
+                     /lab_host="DH10B"
+                     /note="Vector: pDONR201, Site_1: attP1; Site_2: attP2"
+     gene            1..1263
+                     /gene="GSK3B"
+     CDS             1..1263
+                     /gene="GSK3B"
+                     /codon_start=1
+                     /protein_id="CAG38748.1"
+                     /db_xref="GOA:Q6FI27"
+                     /db_xref="HGNC:HGNC:4617"
+                     /db_xref="InterPro:IPR000719"
+                     /db_xref="InterPro:IPR002290"
+                     /db_xref="InterPro:IPR008271"
+                     /db_xref="InterPro:IPR011009"
+                     /db_xref="InterPro:IPR017441"
+                     /db_xref="InterPro:IPR017442"
+                     /db_xref="UniProtKB/TrEMBL:Q6FI27"
+                     /translation="MSGRPRTTSFAESCKPVQQPSAFGSMKVSRDKDGSKVTTVVATP
+                     GQGPDRPQEVSYTDTKVIGNGSFGVVYQAKLCDSGELVAIKKVLQDKRFKNRELQIMR
+                     KLDHCNIVRLRYFFYSSGEKKDEVYLNLVLDYVPETVYRVARHYSRAKQTLPVIYVKL
+                     YMYQLFRSLAYIHSFGICHRDIKPQNLLLDPDTAVLKLCDFGSAKQLVRGEPNVSYIC
+                     SRYYRAPELIFGATDYTSSIDVWSAGCVLAELLLGQPIFPGDSGVDQLVEIIKVLGTP
+                     TREQIREMNPNYTEFKFPQIKAHPWTKVFRPRTPPEAIALCSRLLEYTPTARLTPLEA
+                     CAHSFFDELRDPNVKLPNGRDTPALFNFTTQELSSNPPLATILIPPHARIQAAASTPT
+                     NATAASDANTGDRGQTNNAASASASNST"
+ORIGIN      
+        1 atgtcagggc ggcccagaac cacctccttt gcggagagct gcaagccggt gcagcagcct
+       61 tcagcttttg gcagcatgaa agttagcaga gacaaggacg gcagcaaggt gacaacagtg
+      121 gtggcaactc ctgggcaggg tccagacagg ccacaagaag tcagctatac agacactaaa
+      181 gtgattggaa atggatcatt tggtgtggta tatcaagcca aactttgtga ttcaggagaa
+      241 ctggtcgcca tcaagaaagt attgcaggac aagagattta agaatcgaga gctccagatc
+      301 atgagaaagc tagatcactg taacatagtc cgattgcgtt atttcttcta ctccagtggt
+      361 gagaagaaag atgaggtcta tcttaatctg gtgctggact atgttccgga aacagtatac
+      421 agagttgcca gacactatag tcgagccaaa cagacgctcc ctgtgattta tgtcaagttg
+      481 tatatgtatc agctgttccg aagtttagcc tatatccatt cctttggaat ctgccatcgg
+      541 gatattaaac cgcagaacct cttgttggat cctgatactg ctgtattaaa actctgtgac
+      601 tttggaagtg caaagcagct ggtccgagga gaacccaatg tttcgtatat ctgttctcgg
+      661 tactataggg caccagagtt gatctttgga gccactgatt atacctctag tatagatgta
+      721 tggtctgctg gctgtgtgtt ggctgagctg ttactaggac aaccaatatt tccaggggat
+      781 agtggtgtgg atcagttggt agaaataatc aaggtcctgg gaactccaac aagggagcaa
+      841 atcagagaaa tgaacccaaa ctacacagaa tttaaattcc ctcaaattaa ggcacatcct
+      901 tggactaagg tcttccgacc ccgaactcca ccggaggcaa ttgcactgtg tagccgtctg
+      961 ctggagtata caccaactgc ccgactaaca ccactggaag cttgtgcaca ttcatttttt
+     1021 gatgaattac gggacccaaa tgtcaaacta ccaaatgggc gagacacacc tgcactcttc
+     1081 aacttcacca ctcaagaact gtcaagtaat ccacctctgg ctaccatcct tattcctcct
+     1141 catgctcgga ttcaagcagc tgcttcaacc cccacaaatg ccacagcagc gtcagatgct
+     1201 aatactggag accgtggaca gaccaataat gctgcttctg catcagcttc caactccacc
+     1261 tga
+//
+
